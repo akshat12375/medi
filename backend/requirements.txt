@@ -1,0 +1,16 @@
+Flask
+Flask-RESTful
+Flask-JWT-Extended
+Flask-CORS
+Flask-PyMongo
+Flask-Mail
+Flask-Limiter
+PyOTP
+cryptography
+passlib
+python-dotenv
+gunicorn
+pymongo
+twilio
+requests
+
